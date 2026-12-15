@@ -22,7 +22,7 @@ Har ni frågor är ni alltid välkomna att höra av er till oss.
 
 ## OSA
 
-**Praktiskt: **Vi hoppas att ni vill fira med oss! Svara senast **29 maj **och berätta gärna om *eventuella allergier* eller* specialkost*. För att få en god uppfattning kring hur många bussar som krävs får ni gärna svara om ni ämnar att *åka buss till och från firandet*.
+Vi hoppas att ni vill fira med oss! Svara senast **29 maj** och berätta gärna om *eventuella allergier* eller* specialkost*. För att få en god uppfattning kring hur många bussar som krävs får ni gärna svara om ni ämnar att *åka buss till och från firandet*.
 
 ## Schema
 
