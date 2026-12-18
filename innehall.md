@@ -47,6 +47,10 @@ Vi vill göra er uppmärksamma på att vi på **fredagen den 9 juli** bjuder in 
 
 ## Hitta hit
 
+### Mingel
+**Simson Lounge Bar**
+Strömspromenaden 59330 Västervik
+
 ### Vigsel
 **Lofta kyrka**
 594 93 Gamleby
