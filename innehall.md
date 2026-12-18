@@ -31,11 +31,10 @@ Vi hoppas att ni vill fira med oss! Svara senast **29 maj** och berätta gärna 
 
 ## Schema
 
-Vi vill göra er uppmärksamma på att vi på **fredagen den 9 juli** bjuder in till *förmingel* på Simson Lounge Bar, så att ingen tvingas kallstarta festen dagen efter!
+Vi vill göra er uppmärksamma på att vi på **fredagen den 9 juli** bjuder in till *förmingel* på Simson Loungebar, så att ingen tvingas kallstarta festen dagen efter!
 
 ### Schema Fredag 9 Juli
-- **17:00- 19:00** För-mingel: Simson Lounge Bar
-
+- **17:00- 19:00** För-mingel: Simson Loungebar
 
 ### Schema Lördag 10 juli
 
@@ -48,7 +47,7 @@ Vi vill göra er uppmärksamma på att vi på **fredagen den 9 juli** bjuder in 
 ## Hitta hit
 
 ### Mingel
-**Simson Lounge Bar**
+**Simson Loungebar**
 Strömspromenaden 59330 Västervik
 
 ### Vigsel
@@ -86,7 +85,7 @@ Det finaste ni kan ge oss är att ni kommer och firar med oss. [OM NI VILL GE N�
 
 ## Toastmasters
 
-Talsugna? Spexsugna? Sångsugna? Tal anmäls till toastmaster Måns Hedenskog eller toasmadame Astrid Bringeus Ekdal.
+Talsugna? Spexsugna? Sångsugna? Tal anmäls till toastmaster Måns Hedenskog eller toastmadame Astrid Bringeus Ekdal.
 
 ## Frågor & svar
 
