@@ -20,6 +20,11 @@ Har ni frågor är ni alltid välkomna att höra av er till oss.
 *Varma hälsningar,*
 *Ebba & Axel*
 
+![](bilder/20200725-170959-mxszbf4y.jpg)
+![](bilder/20210717-212040-mxszbh13.jpg)
+![](bilder/20250121-181845-mxszbixo.jpg)
+![](bilder/img-1280-2-mxszbkxw.jpg)
+
 ## OSA
 
 Vi hoppas att ni vill fira med oss! Svara senast **29 maj** och berätta gärna om *eventuella allergier* eller* specialkost*. För att få en god uppfattning kring hur många bussar som krävs får ni gärna svara om ni ämnar att *åka buss till och från firandet*.
@@ -43,19 +48,19 @@ Vi vill göra er uppmärksamma på att vi på **fredagen den 9 juli** bjuder in 
 ## Hitta hit
 
 ### Vigsel
-**[VIGSELPLATS]**
-[ADRESS]
+**Lofta kyrka**
+594 93 Gamleby
 
-[Öppna i kartan](https://maps.google.com)
+[Öppna i kartan](https://www.google.com/maps/place/Lofta+kyrka/@57.9364593,16.4608569,17z/data=!3m1!4b1!4m6!3m5!1s0x465850b17678674d:0x33dd2fc47dd3a507!8m2!3d57.9364593!4d16.4634318!16s%2Fg%2F11dyjgkky?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)
 
 ### Fest
-**[FESTLOKAL]**
-[ADRESS]
+**Åkerholms säteri**
+Åkerholm 1, 594 93 Gamleby
 
 [Öppna i kartan](https://maps.google.com)
 
-### Resa & parkering
-[INFO OM PARKERING, KOLLEKTIVTRAFIK OCH EV. BUSS MELLAN VIGSEL OCH FEST]
+### Resa 
+Buss erbjuds från Västervik, mellan kyrka och festlokal, samt tillbaka till Västervik på natten. Anmäl er till brudparet om ni vill åka med bussen till och från Västervik.
 
 ## Boende
 
