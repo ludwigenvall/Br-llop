@@ -75,22 +75,22 @@ Vi rekommenderar att boka boende i god tid, särskilt under sommaren då Väster
 
 ## Klädkod
 
-Vi önskar att våra gäster klär sig enligt klädkoden mörk kostym. För herrar innebär det en mörkblå, mörkgrå eller svart kostym med skjorta och slips. För damer passar exempelvis en elegant klänning, kjol med topp eller en fin byxdress. Klänningen får gärna vara knälång eller hellång.
+Vi önskar att våra gäster klär sig enligt klädkoden mörk kostym. För herrar innebär det en mörkblå, mörkgrå eller svart kostym med skjorta och slips. För damer passar exempelvis en elegant klänning. Klänningen får gärna vara knälång eller hellång.
 
 På minglet under fredagen är det klädsel efter eget tycke och smak, men en linnekavaj (eller kostym!) är väl aldrig fel?
 
 ## Presenter
 
-Det finaste ni kan ge oss är att ni kommer och firar med oss. [OM NI VILL GE NÅGOT: ÖNSKELISTA, SWISH-NUMMER ELLER LIKNANDE]
+Det finaste ni kan ge oss är att ni kommer och firar med oss, men om ni önskar att ge oss något så mottar vi tacksamt bidrag till upplevelser på vår bröllopsresa till Nya Zeeland! Att just NI har bidragit till en kajaktur i Abel Tasman, en hotellnatt längs nordöns östkust eller ett bungy jump hade kittlat lite extra.
 
 ## Toastmasters
 
-Talsugna? Spexsugna? Sångsugna? Tal anmäls till toastmaster Måns Hedenskog eller toastmadame Astrid Bringeus Ekdal.
+Talsugna? Spexsugna? Sångsugna? Tal anmäls till toastmaster Måns Hedenskog eller toastmadame Astrid Bringeus Ekdahl. Om ditt framförande kräver någon form av utrustning (projektor, ljud etc.) får ni gärna ange det.
 
 ## Frågor & svar
 
 ### Får man ta med barn?
-Barnen är framtiden och allt sånt där, men de är också små partypoopers. Svaret är dessvärre nej.
+Barnen är framtiden och allt sånt där, men de är också små partypoopers. Era telingar är varmt välkomna på vigsel och mingel, men kvällen tillhör de vuxna.
 
 ### Hur fungerar det med mat och allergier?
 Det fungerar! OSA senast 29 maj så ordnar vi det.
